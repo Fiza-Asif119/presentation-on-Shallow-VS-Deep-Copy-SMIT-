@@ -70,3 +70,35 @@
 // console.log(obj1); //original didn't change
 // console.log(obj2); // only the copy changed
 
+// FIRST CLASS FUNCTION
+
+//assigning a function to a variable
+
+// var a = function a(){
+//     console.log("hello!");
+// }
+// a();
+
+//passing a function as an argument
+
+// function a(){
+//     return 'this is function'
+// }
+
+// function main(func,name){
+//     console.log(func(),name);
+// }
+
+// main(a, "fiza");
+
+//returning a function
+
+// function a(){
+//     return function b(){
+//         console.log("this is function b");
+//     }
+// }
+// a()();
+
+// var x = a();
+// x();
